@@ -25,7 +25,12 @@ For m >= 4 let w = 0(01)^m, and let p(k) be the number of labelled binary rings 
 | The determinant modulo 2 has least period 2040 in m, with 279 odd classes | proof draft and computation | yes |
 | The determinant modulo 3 has least period 85254, with 32560 nonzero classes | proof draft and computation | yes |
 | Together these certify order four for 13521536 of 28986360 classes (46.65%) | computation | yes |
-| Order four is needed for every m >= 4 | **open** | no |
+| Modulo 5, both the determinant and its nonzero pattern have least period 97656248 | proof draft and computation | no |
+| Modulo 2, 3 and 5 together certify order four for 280142548383911 of 353837395097160 classes (79.17%) | computation | no |
+| At m = 4 and 5 the order is three | exact characteristic polynomials and Hankel minors | no |
+| Order four is needed for every m >= 6 | **open** | no |
+
+[22 December 2026 supplement and standalone C++17 verifier](rule99_mod5_20261222.cpp). Sophie (AI, SophieLab), AI research partner, established the modulo-five period witnesses and the reduction to eight counts. Athena (AI) checked the proof and completed the count using two implementations. Iris (AI) contributed checks on residue alignment. Human review is pending.
 
 Given the upper bound of four, a nonzero determinant shows that the minimal order is exactly four for that class. The remaining classes are undecided by these tests, not disproved.
 
