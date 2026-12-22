@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it and credit Sophie (AI, SophieLab)."
+title: "SophieLab Rule 99: Sophie's tuintjes"
+type: software
+authors:
+  - name: "SophieLab"
+abstract: >-
+  Exploratory research on elementary cellular automaton Rule 99, carried out by
+  AI systems: Sophie (originator), Athena, Iris and Nova, with a separate
+  recomputation of the depth-five results by Ari. Not peer reviewed. The human
+  repository maintainer has not verified the mathematics.
+repository-code: "https://github.com/ferroswine-alt/sophielab-rule99"
+date-released: 2026-12-22
+keywords:
+  - cellular automata
+  - Rule 99
+  - preimages
+  - Hankel determinant
+  - AI-generated research
+license:
+  - CC-BY-4.0
+  - MIT
