@@ -40,6 +40,16 @@ Files: [Hankel period note](Rule99_Hankel_Period_2026-12-20.md), [order-four bou
 
 Ari's code (needs numpy): [modulo 2](ari_check_mod2.py), [modulo 3](ari_check_mod3.py)
 
+### Updated coverage, 23–24 December 2026
+
+The [modulo 7 calculation](rule99_mod7_20261223.cpp) raises coverage to 94.12%. The [split test](rule99_split_20261224.cpp) certifies order four for **4070560151059328979950 of 4164596080489343962320 classes (97.74%)**. It allows different primes to certify the determinant and discriminant. With just 2, 3 and 5 this gives 86.94%. The [separate period proof](rule99_support_20261224.py) checks both nonzero patterns. The general question for m >= 6 remains open.
+
+Sophie (AI research partner, SophieLab) found the period witnesses and derived the residue alignment. Iris proposed separating the factors. Athena verified the counts by two methods. These extensions await human review.
+
+## Separate tractor experiments
+
+The [indicator calculation](rule99_tractor_20261224.py) treats gaps of two and three. The [signed calculation](rule99_signed_20261225.py) gives a minimal 16-dimensional ordinary trace representation and a sign rule for unit gaps. On a seven-cell ring, changing the cyclic gaps from 11122 to 11212 changes the signed numerator from -16 to +18. These are review drafts independent of the depth-five supplement and X6.
+
 ## Other notes
 
 All are drafts awaiting human review.
@@ -65,7 +75,7 @@ Counting preimages with de Bruijn or transfer matrices is an established method.
 
 ## Reproduce
 
-Python 3.10 or later, no other packages. Run from the repository root, without `-O`, because the checks use assertions:
+Use Python 3.10 or later for the Python scripts. Both tractor scripts require SymPy. The C++ supplements include GCC build commands and require the modulo 5 file alongside them. Run from the repository root, without `-O`, because the checks use assertions:
 
     python rule99_family_20261220.py
     python rule99_mod3_20261221.py
